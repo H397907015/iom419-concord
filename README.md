@@ -12,8 +12,8 @@ Static site for the IOM419 individual assignment (Option C: web portfolio).
 4. Go to **Settings → Pages**. Under **Build and deployment**, choose
    **Deploy from a branch**, branch **main**, folder **/(root)**, then **Save**.
 5. Wait 1–2 minutes. The site will be at:
-   `https://YOUR-USERNAME.github.io/iom419-concord/`
-6. Replace `YOUR-USERNAME` in `index.html` (the `Portfolio URL` line) with your real GitHub username.
+   `https://h397907015.github.io/iom419-concord/`
+6. Replace `h397907015` in `index.html` (the `Portfolio URL` line) with your real GitHub username.
    Also update the PDF snapshot cover if you have already generated it.
 7. Keep the repository and the Pages site public until marking and moderation are complete.
 
