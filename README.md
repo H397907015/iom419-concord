@@ -25,4 +25,4 @@ Static site for the IOM419 individual assignment (Option C: web portfolio).
 - `assets/fig1.png`, `assets/fig2.png` — analytical figures
 - `assets/IOM419_WebPortfolio_2684800.pdf` — PDF snapshot (added after generation)
 
-Word count: 2,152 (excluding navigation, title, references and AI-use statement).
+Word count: 2,195 (excluding navigation, title, references and AI-use statement).
